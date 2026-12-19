@@ -1,0 +1,7 @@
+buildroot/
+buildroot.new.*/
+src/
+modules/
+work.*/
+r8127-boot.log
+.lock
