@@ -5,3 +5,6 @@ modules/
 work.*/
 r8127-boot.log
 .lock
+src.new.*/
+.previous
+.trying
